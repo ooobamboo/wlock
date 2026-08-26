@@ -6,4 +6,4 @@ static Clr colorname[4] = {
 };
 
 /* treat a cleared input like a wrong password (color) */
-static const int failonclear = 1;
+static const int failonclear = 0;
